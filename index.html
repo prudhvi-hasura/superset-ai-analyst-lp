@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Accurate AI Analyst for Superset · PromptQL</title>
+<link rel="stylesheet" href="base.css">
+</head>
+<body>
+<div class="ax">
+
+<header class="ax-nav">
+  <div class="ax-wrap">
+    <a class="ax-logo-word" href="#top"><span class="ax-logo-mark"><i></i></span>PromptQL</a>
+    <div class="ax-nav-r">
+      <a class="ax-btn ax-btn-sec ax-btn-sm" href="#request-demo">Request demo</a>
+      <a class="ax-btn ax-btn-pri ax-btn-sm" href="#get-started">Get started</a>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="ax-hero" id="top">
+  <div class="ax-wrap">
+    <p class="ax-eyebrow">For Apache Superset teams</p>
+    <h1 class="ax-h1">Accurate AI Analyst</h1>
+    <p class="ax-sub"><b>A shortcut for Superset organizations.</b> Connect your data source and your Superset, ask anything in plain language, and get the same numbers your dashboards already report.</p>
+    <div class="ax-ctas">
+      <a class="ax-btn ax-btn-pri" href="#get-started">Get started</a>
+      <a class="ax-btn ax-btn-sec" href="#request-demo">Request demo</a>
+    </div>
+    <div class="ax-q">
+      <span>“How did net revenue trend last quarter, by region?”</span>
+      <em>1:1 with your dashboard</em>
+    </div>
+  </div>
+</section>
+
+<!-- 01 THE PROBLEM: THE JOURNEY -->
+<section class="ax-fold alt" id="problem">
+  <div class="ax-wrap">
+    <div class="ax-center">
+      <p class="ax-kicker"><b>01</b> The problem</p>
+      <h2 class="ax-h2">Every team takes the same long road to talk-to-data.</h2>
+      <p class="ax-why">Leaders want a god's-eye view of the business: ask a question in plain language, get the real number. Here's how teams usually try to get there.</p>
+    </div>
+
+    <ol class="ax-journey">
+      <li class="ax-jstep">
+        <div class="ax-jrail"><span class="ax-jn">1</span><span class="ax-jline"></span></div>
+        <h3>Start with text-to-SQL</h3>
+        <p>Point an AI at the warehouse. It reads table schemas and writes queries on the fly.</p>
+      </li>
+      <li class="ax-jstep pain">
+        <div class="ax-jrail"><span class="ax-jn">2</span><span class="ax-jline"></span></div>
+        <h3>The AI is confidently wrong</h3>
+        <p>Answers sound sure, but they don't match the numbers the business actually reports.</p>
+        <span class="ax-tag bad">Can't trust it</span>
+      </li>
+      <li class="ax-jstep">
+        <div class="ax-jrail"><span class="ax-jn">3</span><span class="ax-jline"></span></div>
+        <h3>Add skills and semantic context</h3>
+        <p>Teams write skills and semantic-layer definitions to teach the AI how the business measures things.</p>
+      </li>
+      <li class="ax-jstep pain">
+        <div class="ax-jrail"><span class="ax-jn">4</span><span class="ax-jline"></span></div>
+        <h3>Accuracy or upkeep becomes the pain</h3>
+        <p>Either answers still drift, or maintaining all that context becomes the job, and it never scales to the whole org.</p>
+        <span class="ax-tag warn">Doesn't scale</span>
+      </li>
+    </ol>
+
+    <a class="ax-jfork" href="#shortcut">
+      <div><b>Or take the shortcut.</b><span>Skip steps 1–4. Your BI already holds the context.</span></div>
+      <i class="ax-btn ax-btn-pri">See how →</i>
+    </a>
+  </div>
+</section>
+
+<!-- 02 THE SHORTCUT -->
+<section class="ax-fold" id="shortcut">
+  <div class="ax-wrap">
+    <div class="ax-center">
+      <p class="ax-kicker"><b>02</b> The shortcut</p>
+      <h2 class="ax-h2">Instant, 1:1 accuracy on what your org measures today.</h2>
+      <p class="ax-chars">From day one<i class="ax-dot">·</i>Grounded in Superset<i class="ax-dot">·</i>No skills to write or maintain</p>
+      <p class="ax-why">Connect two things. Your data source holds the data, and every query runs there. Superset holds the context: your analysts already built every metric, filter and edge case into it. Instead of skills, the AI analyst grounds itself in Superset, then queries your data so the answer matches your dashboards exactly.</p>
+    </div>
+    <div class="ax-conn">
+      <div class="ax-cnode"><span class="ax-k">Connection 1</span><b>Your data source</b><p>The warehouse or database your Superset dashboards are built on. Every query runs here.</p><span class="ax-tag ok">The data</span></div>
+      <div class="ax-carr">→</div>
+      <div class="ax-cnode core"><span class="ax-k">PromptQL</span><b>Accurate AI Analyst</b><p>Reads Superset to learn how each number is defined, then queries your data source.</p></div>
+      <div class="ax-carr">←</div>
+      <div class="ax-cnode"><span class="ax-k">Connection 2</span><b>Your Superset</b><p>Dashboards, charts, metrics and datasets. Used only as context, never as the data path.</p><span class="ax-tag warn">The context</span></div>
+    </div>
+
+
+    <div class="ax-card ax-trace">
+      <div class="ax-tlabel"><span class="ax-k">You ask</span></div>
+      <div class="ax-tq">“Net revenue last quarter, by region?”</div>
+
+      <div class="ax-tlabel" style="margin-top:34px"><span class="ax-k">It traces the answer back through your Superset</span></div>
+      <div class="ax-hops">
+        <div class="ax-hop"><span class="ax-k">01 · Dashboard</span><b>Revenue overview</b><span class="cap">Where the number is reported</span><code>filters: quarter, region</code></div>
+        <div class="ax-harr">→</div>
+        <div class="ax-hop"><span class="ax-k">02 · Chart</span><b>Net revenue by region</b><span class="cap">How it's sliced</span><code>grain: quarter · by region</code></div>
+        <div class="ax-harr">→</div>
+        <div class="ax-hop"><span class="ax-k">03 · Metric</span><b>net_revenue</b><span class="cap">How it's calculated</span><code>SUM(amount) − SUM(refunds)</code></div>
+        <div class="ax-harr">→</div>
+        <div class="ax-hop"><span class="ax-k">04 · Dataset</span><b>orders_clean</b><span class="cap">Which rows count</span><code class="acc">no test orders · no internal regions</code></div>
+      </div>
+
+      <div class="ax-tlabel"><span class="ax-k">It writes the query from that context and runs it on your data source</span></div>
+      <div class="ax-run"><div class="ax-run-h"><span class="ax-k">Query · your data source</span><span class="ax-tag ok">The data</span></div><pre>SELECT region, SUM(amount) - SUM(refunds) AS net_revenue
+FROM orders_clean
+WHERE quarter = '2026-Q3'
+  AND is_test = false
+  AND region &lt;&gt; 'internal'
+GROUP BY region</pre></div>
+
+      <div class="ax-tlabel"><span class="ax-k">You get</span></div>
+      <div class="ax-ta"><strong>$4.34M</strong><span class="m">✓ 1:1 with Revenue overview</span><span class="x">text-to-SQL guess: <s>$4.82M</s></span></div>
+    </div>
+
+    <div class="ax-points">
+      <div class="ax-point"><h3>Day-one, 1:1 accuracy</h3><p>Answers match what your organization already reports, from the first question.</p></div>
+      <div class="ax-point"><h3>Superset for context, your data source for data</h3><p>Superset tells the analyst how each metric is defined. Every query runs on your data source.</p></div>
+      <div class="ax-point"><h3>Nothing to maintain</h3><p>No skill files, no schema docs, no semantic layer to keep in sync.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 THE CONTEXT SUPERSET LOSES -->
+<section class="ax-fold alt flip" id="context">
+  <div class="ax-wrap ax-fold-grid">
+    <div class="ax-copy">
+      <p class="ax-kicker"><b>03</b> The context Superset loses</p>
+      <h2 class="ax-h2">Dashboards keep the how. They lose the why.</h2>
+      <p class="ax-why">When you build a dashboard in Superset, the calculation survives but the reasoning behind it disappears into chart config.</p>
+      <p class="ax-why">Every question the AI analyst answers documents that metric in a shared wiki: exactly how it's calculated today. Your team adds the why over time, so the context lives with the analyst instead of getting lost.</p>
+    </div>
+    <div class="ax-vis ax-ctx">
+      <div class="ax-card ax-pad">
+        <div class="ax-card-h"><span class="ax-card-t">In Superset</span><span class="ax-k">chart config</span></div>
+<div class="ax-cfg">metric:   SUM(amount) - SUM(refunds)
+dataset:  orders_clean
+filter:   is_test = false
+filter:   region != 'internal'
+<span class="lost">why?     ……</span></div>
+      </div>
+      <div class="ax-arrow">every question documents the metric</div>
+      <div class="ax-card ax-pad ax-wiki">
+        <div class="ax-card-h"><span class="ax-k">Shared wiki</span><span class="ax-tag ok">Lives with the analyst</span></div>
+        <h4>Net revenue</h4>
+        <p class="def">Revenue after refunds, as reported on the Revenue overview dashboard.</p>
+        <div class="ax-wsec"><span class="ax-k">How it's calculated</span>
+          <p><code>SUM(amount) − SUM(refunds)</code> on <code>orders_clean</code>, excluding test orders and internal regions.</p></div>
+        <div class="ax-wsec"><span class="ax-k">Why · added by your team</span>
+          <div class="ax-why-list">
+            <div class="ax-why-item"><span class="ax-av" style="background:#5E7D1E">FL</span><div>Internal regions are excluded because they book demo orders.<small>finance lead</small></div></div>
+            <div class="ax-why-item"><span class="ax-av" style="background:#2E3140">AN</span><div>Refunds count in the month they're issued, not the month of sale.<small>analyst</small></div></div>
+            <div class="ax-why-item add"><span class="ax-av">+</span><div>Anyone can add the next reason</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 IT COMPOUNDS -->
+<section class="ax-fold alt" id="compounds">
+  <div class="ax-wrap">
+    <div class="ax-center">
+      <p class="ax-kicker"><b>04</b> It compounds</p>
+      <h2 class="ax-h2">It gets sharper every time your team uses it.</h2>
+      <p class="ax-why">Day one is the shortcut: the analyst copies Superset's calculations exactly. From there, every question and every <b>Add to wiki</b> adds context, and the pages link up: metrics to the datasets they use, the terms they share and the reasons behind them. Once enough context has built up, the analyst knows how your business measures itself, not just how a dashboard was configured.</p>
+    </div>
+    <div class="ax-grow"><div class="ax-card ax-gcard"><div class="ax-gtop"><span class="ax-k">01 · Day one</span><div class="ax-gstat"><span><b>5</b> pages</span><span><b>3</b> links</span><span><b>0</b> whys</span></div></div>
+      <svg class="ax-gsvg" viewBox="0 0 400 240" role="img" aria-label="Wiki pages linking up over time"><g class="s1"><line class="g-e" x1="110" y1="118" x2="48" y2="192"/></g><g class="s1"><line class="g-e" x1="110" y1="118" x2="62" y2="44"/></g><g class="s1"><line class="g-e" x1="296" y1="112" x2="345" y2="192"/></g><g class="g-n s1"><circle class="g-m" cx="110" cy="118" r="9"/><text class="g-l" x="110" y="140" text-anchor="middle">net_revenue</text></g><g class="g-n s1"><rect class="g-d" x="41" y="185" width="14" height="14" rx="3"/><text class="g-l" x="48" y="214" text-anchor="middle">orders_clean</text></g><g class="g-n s1"><rect class="g-b" x="53" y="38" width="18" height="12" rx="2"/><text class="g-l" x="62" y="30" text-anchor="middle">Revenue overview</text></g><g class="g-n s1"><circle class="g-m" cx="296" cy="112" r="9"/><text class="g-l" x="296" y="134" text-anchor="middle">active_customers</text></g><g class="g-n s1"><rect class="g-d" x="338" y="185" width="14" height="14" rx="3"/><text class="g-l" x="345" y="214" text-anchor="middle">customers</text></g></svg><h3>First questions</h3><p>Each answer documents the metric it used, with the exact calculation traced from Superset.</p></div><div class="ax-card ax-gcard"><div class="ax-gtop"><span class="ax-k">02 · With use</span><div class="ax-gstat"><span><b>8</b> pages</span><span><b>9</b> links</span><span><b>2</b> whys</span></div></div>
+      <svg class="ax-gsvg" viewBox="0 0 400 240" role="img" aria-label="Wiki pages linking up over time"><g class="s1"><line class="g-e" x1="110" y1="118" x2="48" y2="192"/></g><g class="s1"><line class="g-e" x1="110" y1="118" x2="62" y2="44"/></g><g class="s1"><line class="g-e" x1="296" y1="112" x2="345" y2="192"/></g><g class="s2"><line class="g-e g-ew" x1="150" y1="92" x2="110" y2="118"/></g><g class="s2"><line class="g-e g-ew" x1="258" y1="84" x2="296" y2="112"/></g><g class="s2"><line class="g-e" x1="204" y1="50" x2="110" y2="118"/></g><g class="s2"><line class="g-e" x1="204" y1="50" x2="296" y2="112"/></g><g class="s2"><line class="g-e" x1="352" y1="52" x2="296" y2="112"/></g><g class="s2"><line class="g-e" x1="352" y1="52" x2="345" y2="192"/></g><g class="s2"><line class="g-e" x1="190" y1="184" x2="110" y2="118"/></g><g class="s2"><line class="g-e" x1="190" y1="184" x2="48" y2="192"/></g><g class="g-n s1"><circle class="g-m" cx="110" cy="118" r="9"/><text class="g-l" x="110" y="140" text-anchor="middle">net_revenue</text></g><g class="g-n s1"><rect class="g-d" x="41" y="185" width="14" height="14" rx="3"/><text class="g-l" x="48" y="214" text-anchor="middle">orders_clean</text></g><g class="g-n s1"><rect class="g-b" x="53" y="38" width="18" height="12" rx="2"/><text class="g-l" x="62" y="30" text-anchor="middle">Revenue overview</text></g><g class="g-n s1"><circle class="g-m" cx="296" cy="112" r="9"/><text class="g-l" x="296" y="134" text-anchor="middle">active_customers</text></g><g class="g-n s1"><rect class="g-d" x="338" y="185" width="14" height="14" rx="3"/><text class="g-l" x="345" y="214" text-anchor="middle">customers</text></g><g class="g-n s2"><circle class="g-w" cx="150" cy="92" r="4.5"/></g><g class="g-n s2"><circle class="g-w" cx="258" cy="84" r="4.5"/></g><g class="g-n s2"><circle class="g-t" cx="204" cy="50" r="6"/><text class="g-l g-lt" x="204" y="38" text-anchor="middle">region</text></g><g class="g-n s2"><circle class="g-m" cx="352" cy="52" r="9"/><text class="g-l" x="352" y="38" text-anchor="middle">churn_rate</text></g><g class="g-n s2"><circle class="g-m" cx="190" cy="184" r="9"/><text class="g-l" x="190" y="206" text-anchor="middle">avg_order_value</text></g></svg><h3>Your team keeps asking</h3><p>Corrections and team notes go in with Add to wiki. Pages start linking: metrics to datasets, shared terms and each other.</p></div><div class="ax-card ax-gcard"><div class="ax-gtop"><span class="ax-k">03 · Over time</span><div class="ax-gstat"><span><b>11</b> pages</span><span><b>17</b> links</span><span><b>5</b> whys</span></div></div>
+      <svg class="ax-gsvg" viewBox="0 0 400 240" role="img" aria-label="Wiki pages linking up over time"><g class="s1"><line class="g-e" x1="110" y1="118" x2="48" y2="192"/></g><g class="s1"><line class="g-e" x1="110" y1="118" x2="62" y2="44"/></g><g class="s1"><line class="g-e" x1="296" y1="112" x2="345" y2="192"/></g><g class="s2"><line class="g-e g-ew" x1="150" y1="92" x2="110" y2="118"/></g><g class="s2"><line class="g-e g-ew" x1="258" y1="84" x2="296" y2="112"/></g><g class="s2"><line class="g-e" x1="204" y1="50" x2="110" y2="118"/></g><g class="s2"><line class="g-e" x1="204" y1="50" x2="296" y2="112"/></g><g class="s2"><line class="g-e" x1="352" y1="52" x2="296" y2="112"/></g><g class="s2"><line class="g-e" x1="352" y1="52" x2="345" y2="192"/></g><g class="s2"><line class="g-e" x1="190" y1="184" x2="110" y2="118"/></g><g class="s2"><line class="g-e" x1="190" y1="184" x2="48" y2="192"/></g><g class="s3"><line class="g-e" x1="206" y1="132" x2="110" y2="118"/></g><g class="s3"><line class="g-e" x1="206" y1="132" x2="296" y2="112"/></g><g class="s3"><line class="g-e" x1="206" y1="132" x2="190" y2="184"/></g><g class="s3"><line class="g-e" x1="44" y1="118" x2="48" y2="192"/></g><g class="s3"><line class="g-e" x1="44" y1="118" x2="110" y2="118"/></g><g class="s3"><line class="g-e" x1="270" y1="222" x2="345" y2="192"/></g><g class="s3"><line class="g-e" x1="270" y1="222" x2="206" y2="132"/></g><g class="s3"><line class="g-e g-ew" x1="70" y1="92" x2="44" y2="118"/></g><g class="s3"><line class="g-e g-ew" x1="232" y1="196" x2="190" y2="184"/></g><g class="s3"><line class="g-e g-ew" x1="326" y1="148" x2="352" y2="52"/></g><g class="s3"><line class="g-e" x1="352" y1="52" x2="206" y2="132"/></g><g class="g-n s1"><circle class="g-m" cx="110" cy="118" r="9"/><text class="g-l" x="110" y="140" text-anchor="middle">net_revenue</text></g><g class="g-n s1"><rect class="g-d" x="41" y="185" width="14" height="14" rx="3"/><text class="g-l" x="48" y="214" text-anchor="middle">orders_clean</text></g><g class="g-n s1"><rect class="g-b" x="53" y="38" width="18" height="12" rx="2"/><text class="g-l" x="62" y="30" text-anchor="middle">Revenue overview</text></g><g class="g-n s1"><circle class="g-m" cx="296" cy="112" r="9"/><text class="g-l" x="296" y="134" text-anchor="middle">active_customers</text></g><g class="g-n s1"><rect class="g-d" x="338" y="185" width="14" height="14" rx="3"/><text class="g-l" x="345" y="214" text-anchor="middle">customers</text></g><g class="g-n s2"><circle class="g-w" cx="150" cy="92" r="4.5"/></g><g class="g-n s2"><circle class="g-w" cx="258" cy="84" r="4.5"/></g><g class="g-n s2"><circle class="g-t" cx="204" cy="50" r="6"/><text class="g-l g-lt" x="204" y="38" text-anchor="middle">region</text></g><g class="g-n s2"><circle class="g-m" cx="352" cy="52" r="9"/><text class="g-l" x="352" y="38" text-anchor="middle">churn_rate</text></g><g class="g-n s2"><circle class="g-m" cx="190" cy="184" r="9"/><text class="g-l" x="190" y="206" text-anchor="middle">avg_order_value</text></g><g class="g-n s3"><circle class="g-t" cx="206" cy="132" r="6"/><text class="g-l g-lt" x="206" y="121" text-anchor="middle">fiscal quarter</text></g><g class="g-n s3"><circle class="g-m" cx="44" cy="118" r="9"/><text class="g-l" x="44" y="104" text-anchor="middle">gross_margin</text></g><g class="g-n s3"><circle class="g-m" cx="270" cy="222" r="9"/><text class="g-l" x="284" y="226" text-anchor="start">cac</text></g><g class="g-n s3"><circle class="g-w" cx="70" cy="92" r="4.5"/></g><g class="g-n s3"><circle class="g-w" cx="232" cy="196" r="4.5"/></g><g class="g-n s3"><circle class="g-w" cx="326" cy="148" r="4.5"/></g></svg><h3>Enough context</h3><p>A connected map of how your business measures itself. New questions are answered from context your team already confirmed, not guessed from schemas.</p></div></div>
+    <div class="ax-glegend"><span><i class="lg-m"></i>Metric</span><span><i class="lg-d"></i>Dataset</span><span><i class="lg-b"></i>Dashboard</span><span><i class="lg-t"></i>Shared term</span><span><i class="lg-w"></i>Why, added by your team</span></div>
+    <div class="ax-points">
+      <div class="ax-point"><h3>Every question documents a metric</h3><p>Coverage grows with use. Nobody has to sit down and write it.</p></div>
+      <div class="ax-point"><h3>Add to wiki captures the why</h3><p>When someone corrects or explains a number, it's saved once and shared with everyone.</p></div>
+      <div class="ax-point"><h3>Connected, not a pile of files</h3><p>Pages link to each other, so context stays findable as it grows. Not skill files that need upkeep.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 GET STARTED -->
+<section class="ax-fold" id="get-started">
+  <div class="ax-wrap">
+    <div class="ax-center">
+      <p class="ax-kicker"><b>05</b> Get started</p>
+      <h2 class="ax-h2">Your first accurate answer in three steps.</h2>
+    </div>
+    <div class="ax-gs">
+      <div class="ax-card ax-gs-c">
+        <span class="ax-gs-n">01</span>
+        <h3>Create a free PromptQL project</h3>
+        <p>Free to start, no setup beyond the two connections.</p>
+      </div>
+      <div class="ax-card ax-gs-c">
+        <span class="ax-gs-n">02</span>
+        <h3>Connect your data source</h3>
+        <p>The warehouse or database behind your dashboards. This is where queries run.</p>
+      </div>
+      <div class="ax-card ax-gs-c">
+        <span class="ax-gs-n">03</span>
+        <h3>Connect Superset</h3>
+        <p>Your dashboards become the context. Then ask your first question.</p>
+      </div>
+    </div>
+    <div class="ax-ctas" style="margin-top:32px"><a class="ax-btn ax-btn-pri" href="#get-started">Get started</a></div>
+    <p class="ax-gs-note">Interactive tutorial · coming soon</p>
+  </div>
+</section>
+
+<!-- CLOSER -->
+<section class="ax-closer" id="request-demo">
+  <div class="ax-wrap">
+    <h2 class="ax-h2">Give your leaders answers they can trust.</h2>
+    <p class="ax-why">Start from the numbers your Superset dashboards already report, and keep the context behind them.</p>
+    <div class="ax-ctas">
+      <a class="ax-btn ax-btn-pri" href="#get-started">Get started</a>
+      <a class="ax-btn ax-btn-sec dark" href="#request-demo">Request demo</a>
+    </div>
+  </div>
+</section>
+<footer class="ax-foot"><div class="ax-wrap"><span>© PromptQL</span><span>Mockup · draft copy · placeholder links</span></div></footer>
+</div>
+</body>
+</html>
